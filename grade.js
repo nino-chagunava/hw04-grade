@@ -18,7 +18,7 @@ if (score >= 91) {
 }
 
 
-const status = score >= 51 ? "passed" : "not passed";
+const status = score >= 51 ? "passed" : "not passed"
 
 
 let message;
